@@ -1,0 +1,24 @@
+[project]
+name = "serverless-rag"
+version = "0.1.0"
+description = "Serverless RAG on S3 — every stateful component is S3 (Vectors, Annotations, Metadata)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.117.0",
+    "boto3>=1.43.51",
+    "datasets>=5.0.0",
+    "numpy>=2.5.1",
+    "onnxruntime>=1.27.0",
+    "pyarrow==25.0.0",
+    "tokenizers>=0.23.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

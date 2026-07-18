@@ -1,0 +1,46 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# Downloaded model artifacts (fetched by tests/conftest.py or Docker build)
+.model_cache/
+
+# Downloaded/derived dataset slices (fetched by scripts/prepare_nq_sample.py)
+.data_cache/
+
+# Local secrets (never commit)
+.env.ghost
+
+# CDK synth output
+infra/cdk.out/
+
+# Deploy outputs (environment-specific resource names/ARNs)
+.cdk-outputs.json
+
+# Editor / tooling / test caches
+.idea/
+.pytest_cache/
+.claude/
+
+# Local scratch: diagram + chart sources, review artifacts (charts are
+# uploaded to the blog; the repo carries a Mermaid diagram in the README)
+scratch_diagrams/
+
+# Blog-publishing tooling and draft (personal blog, not part of the project)
+scripts/publish_ghost_draft.py
+blog_post_draft.md
+
+# Local-only: append-only build lab notebook, and the AI-agent project charter
+# (the README notes the project was Claude-assisted)
+notes.md
+CLAUDE.md

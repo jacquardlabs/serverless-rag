@@ -1,0 +1,1391 @@
+{
+  "warm_n": 120,
+  "cold_n": 10,
+  "full_path_n": 15,
+  "warm": {
+    "embed_ms": {
+      "n": 120,
+      "min": 6.63,
+      "p50": 7.55,
+      "p95": 10.399000000000001,
+      "p99": 11.632800000000003,
+      "max": 13.9
+    },
+    "query_vectors_ms": {
+      "n": 120,
+      "min": 57.49,
+      "p50": 68.0,
+      "p95": 179.597,
+      "p99": 221.84780000000006,
+      "max": 239.5
+    },
+    "hydrate_ms": {
+      "n": 120,
+      "min": 42.25,
+      "p50": 100.475,
+      "p95": 163.5715,
+      "p99": 188.00280000000004,
+      "max": 213.21
+    },
+    "retrieval_total_ms": {
+      "n": 120,
+      "min": 112.49,
+      "p50": 189.475,
+      "p95": 302.134,
+      "p99": 356.6163,
+      "max": 373.21
+    }
+  },
+  "full_path_incl_llm": {
+    "llm_generate_ms": {
+      "n": 15,
+      "min": 1804.59,
+      "p50": 4172.65,
+      "p95": 11309.526999999991,
+      "p99": 15963.457399999994,
+      "max": 17126.94
+    },
+    "total_ms": {
+      "n": 15,
+      "min": 2012.61,
+      "p50": 4341.18,
+      "p95": 11498.211999999992,
+      "p99": 16159.450399999994,
+      "max": 17324.76
+    }
+  },
+  "cold": [
+    {
+      "embed": 9.35,
+      "query_vectors": 84.81,
+      "hydrate": 243.72,
+      "retrieval_total": 337.89,
+      "llm_generate": 0.0,
+      "total": 337.89,
+      "wall_ms": 2912.7323330030777,
+      "init_duration_ms": 2213.83,
+      "cold": true
+    },
+    {
+      "embed": 10.25,
+      "query_vectors": 86.29,
+      "hydrate": 197.7,
+      "retrieval_total": 294.24,
+      "llm_generate": 0.0,
+      "total": 294.24,
+      "wall_ms": 2843.6847499979194,
+      "init_duration_ms": 2285.21,
+      "cold": true
+    },
+    {
+      "embed": 8.31,
+      "query_vectors": 91.93,
+      "hydrate": 149.36,
+      "retrieval_total": 249.61,
+      "llm_generate": 0.0,
+      "total": 249.61,
+      "wall_ms": 2272.4848329962697,
+      "init_duration_ms": 1762.45,
+      "cold": true
+    },
+    {
+      "embed": 12.24,
+      "query_vectors": 237.96,
+      "hydrate": 190.06,
+      "retrieval_total": 440.26,
+      "llm_generate": 0.0,
+      "total": 440.26,
+      "wall_ms": 3094.3564580084058,
+      "init_duration_ms": 2368.31,
+      "cold": true
+    },
+    {
+      "embed": 8.19,
+      "query_vectors": 113.52,
+      "hydrate": 215.83,
+      "retrieval_total": 337.54,
+      "llm_generate": 0.0,
+      "total": 337.54,
+      "wall_ms": 2484.1151669970714,
+      "init_duration_ms": 1868.81,
+      "cold": true
+    },
+    {
+      "embed": 9.48,
+      "query_vectors": 182.31,
+      "hydrate": 180.8,
+      "retrieval_total": 372.58,
+      "llm_generate": 0.0,
+      "total": 372.58,
+      "wall_ms": 2946.0128329956206,
+      "init_duration_ms": 2341.92,
+      "cold": true
+    },
+    {
+      "embed": 6.73,
+      "query_vectors": 209.31,
+      "hydrate": 173.69,
+      "retrieval_total": 389.73,
+      "llm_generate": 0.0,
+      "total": 389.73,
+      "wall_ms": 2514.3507920001866,
+      "init_duration_ms": 1763.03,
+      "cold": true
+    },
+    {
+      "embed": 12.25,
+      "query_vectors": 94.47,
+      "hydrate": 202.23,
+      "retrieval_total": 308.96,
+      "llm_generate": 0.0,
+      "total": 308.96,
+      "wall_ms": 2766.1584169982234,
+      "init_duration_ms": 2206.07,
+      "cold": true
+    },
+    {
+      "embed": 9.59,
+      "query_vectors": 83.71,
+      "hydrate": 191.86,
+      "retrieval_total": 285.16,
+      "llm_generate": 0.0,
+      "total": 285.16,
+      "wall_ms": 2838.072208003723,
+      "init_duration_ms": 2327.25,
+      "cold": true
+    },
+    {
+      "embed": 11.89,
+      "query_vectors": 90.41,
+      "hydrate": 211.02,
+      "retrieval_total": 313.32,
+      "llm_generate": 0.0,
+      "total": 313.32,
+      "wall_ms": 3222.956334007904,
+      "init_duration_ms": 2672.45,
+      "cold": true
+    }
+  ],
+  "gate_metric": "warm.retrieval_total_ms.p95",
+  "gate_threshold_ms": 500,
+  "warm_raw": [
+    {
+      "embed": 6.83,
+      "query_vectors": 79.89,
+      "hydrate": 66.49,
+      "retrieval_total": 153.21,
+      "llm_generate": 0.0,
+      "total": 153.21,
+      "wall_ms": 207.7372500061756
+    },
+    {
+      "embed": 7.49,
+      "query_vectors": 64.1,
+      "hydrate": 52.17,
+      "retrieval_total": 123.76,
+      "llm_generate": 0.0,
+      "total": 123.76,
+      "wall_ms": 184.89854098879732
+    },
+    {
+      "embed": 7.59,
+      "query_vectors": 120.11,
+      "hydrate": 103.62,
+      "retrieval_total": 231.32,
+      "llm_generate": 0.0,
+      "total": 231.32,
+      "wall_ms": 322.7214590006042
+    },
+    {
+      "embed": 7.5,
+      "query_vectors": 62.74,
+      "hydrate": 42.25,
+      "retrieval_total": 112.49,
+      "llm_generate": 0.0,
+      "total": 112.49,
+      "wall_ms": 157.17883300385438
+    },
+    {
+      "embed": 8.98,
+      "query_vectors": 136.98,
+      "hydrate": 62.88,
+      "retrieval_total": 208.84,
+      "llm_generate": 0.0,
+      "total": 208.84,
+      "wall_ms": 358.57691599812824
+    },
+    {
+      "embed": 6.72,
+      "query_vectors": 200.48,
+      "hydrate": 91.47,
+      "retrieval_total": 298.68,
+      "llm_generate": 0.0,
+      "total": 298.68,
+      "wall_ms": 347.1295839990489
+    },
+    {
+      "embed": 6.63,
+      "query_vectors": 83.48,
+      "hydrate": 96.64,
+      "retrieval_total": 186.75,
+      "llm_generate": 0.0,
+      "total": 186.75,
+      "wall_ms": 232.96083399327472
+    },
+    {
+      "embed": 9.54,
+      "query_vectors": 109.56,
+      "hydrate": 92.81,
+      "retrieval_total": 211.91,
+      "llm_generate": 0.0,
+      "total": 211.91,
+      "wall_ms": 268.1732089986326
+    },
+    {
+      "embed": 6.69,
+      "query_vectors": 82.42,
+      "hydrate": 85.97,
+      "retrieval_total": 175.08,
+      "llm_generate": 0.0,
+      "total": 175.08,
+      "wall_ms": 215.6240420008544
+    },
+    {
+      "embed": 8.83,
+      "query_vectors": 164.1,
+      "hydrate": 105.05,
+      "retrieval_total": 277.98,
+      "llm_generate": 0.0,
+      "total": 277.98,
+      "wall_ms": 323.8241249928251
+    },
+    {
+      "embed": 8.79,
+      "query_vectors": 61.75,
+      "hydrate": 112.69,
+      "retrieval_total": 183.23,
+      "llm_generate": 0.0,
+      "total": 183.23,
+      "wall_ms": 228.96433300047647
+    },
+    {
+      "embed": 8.85,
+      "query_vectors": 141.98,
+      "hydrate": 143.22,
+      "retrieval_total": 294.05,
+      "llm_generate": 0.0,
+      "total": 294.05,
+      "wall_ms": 339.6502079995116
+    },
+    {
+      "embed": 7.4,
+      "query_vectors": 62.99,
+      "hydrate": 133.92,
+      "retrieval_total": 204.32,
+      "llm_generate": 0.0,
+      "total": 204.32,
+      "wall_ms": 248.5621660016477
+    },
+    {
+      "embed": 6.66,
+      "query_vectors": 226.86,
+      "hydrate": 91.23,
+      "retrieval_total": 324.74,
+      "llm_generate": 0.0,
+      "total": 324.74,
+      "wall_ms": 455.0860410090536
+    },
+    {
+      "embed": 13.9,
+      "query_vectors": 177.06,
+      "hydrate": 167.22,
+      "retrieval_total": 358.18,
+      "llm_generate": 0.0,
+      "total": 358.18,
+      "wall_ms": 412.61379201023374
+    },
+    {
+      "embed": 7.46,
+      "query_vectors": 60.92,
+      "hydrate": 98.11,
+      "retrieval_total": 166.49,
+      "llm_generate": 0.0,
+      "total": 166.49,
+      "wall_ms": 217.73916600795928
+    },
+    {
+      "embed": 8.73,
+      "query_vectors": 143.68,
+      "hydrate": 112.15,
+      "retrieval_total": 264.56,
+      "llm_generate": 0.0,
+      "total": 264.56,
+      "wall_ms": 310.66029200155754
+    },
+    {
+      "embed": 6.7,
+      "query_vectors": 59.98,
+      "hydrate": 119.83,
+      "retrieval_total": 186.51,
+      "llm_generate": 0.0,
+      "total": 186.51,
+      "wall_ms": 234.0934170060791
+    },
+    {
+      "embed": 7.67,
+      "query_vectors": 59.4,
+      "hydrate": 112.37,
+      "retrieval_total": 179.44,
+      "llm_generate": 0.0,
+      "total": 179.44,
+      "wall_ms": 225.87945801205933
+    },
+    {
+      "embed": 8.51,
+      "query_vectors": 78.52,
+      "hydrate": 106.52,
+      "retrieval_total": 193.55,
+      "llm_generate": 0.0,
+      "total": 193.55,
+      "wall_ms": 240.21954101044685
+    },
+    {
+      "embed": 9.69,
+      "query_vectors": 64.47,
+      "hydrate": 163.41,
+      "retrieval_total": 237.57,
+      "llm_generate": 0.0,
+      "total": 237.57,
+      "wall_ms": 278.9718330022879
+    },
+    {
+      "embed": 7.57,
+      "query_vectors": 61.25,
+      "hydrate": 151.78,
+      "retrieval_total": 220.6,
+      "llm_generate": 0.0,
+      "total": 220.6,
+      "wall_ms": 262.9147920088144
+    },
+    {
+      "embed": 8.39,
+      "query_vectors": 58.88,
+      "hydrate": 79.24,
+      "retrieval_total": 146.51,
+      "llm_generate": 0.0,
+      "total": 146.51,
+      "wall_ms": 195.22104199859314
+    },
+    {
+      "embed": 9.73,
+      "query_vectors": 64.93,
+      "hydrate": 120.91,
+      "retrieval_total": 195.57,
+      "llm_generate": 0.0,
+      "total": 195.57,
+      "wall_ms": 263.2851660018787
+    },
+    {
+      "embed": 11.8,
+      "query_vectors": 106.94,
+      "hydrate": 102.98,
+      "retrieval_total": 221.72,
+      "llm_generate": 0.0,
+      "total": 221.72,
+      "wall_ms": 266.9402089959476
+    },
+    {
+      "embed": 6.83,
+      "query_vectors": 78.31,
+      "hydrate": 90.6,
+      "retrieval_total": 175.74,
+      "llm_generate": 0.0,
+      "total": 175.74,
+      "wall_ms": 229.15637500409503
+    },
+    {
+      "embed": 9.81,
+      "query_vectors": 151.0,
+      "hydrate": 92.02,
+      "retrieval_total": 252.83,
+      "llm_generate": 0.0,
+      "total": 252.83,
+      "wall_ms": 296.6144170059124
+    },
+    {
+      "embed": 6.66,
+      "query_vectors": 152.66,
+      "hydrate": 73.82,
+      "retrieval_total": 233.14,
+      "llm_generate": 0.0,
+      "total": 233.14,
+      "wall_ms": 276.3960419979412
+    },
+    {
+      "embed": 10.92,
+      "query_vectors": 80.38,
+      "hydrate": 91.25,
+      "retrieval_total": 182.55,
+      "llm_generate": 0.0,
+      "total": 182.55,
+      "wall_ms": 228.96091699658427
+    },
+    {
+      "embed": 6.67,
+      "query_vectors": 82.53,
+      "hydrate": 77.13,
+      "retrieval_total": 166.33,
+      "llm_generate": 0.0,
+      "total": 166.33,
+      "wall_ms": 213.8062500016531
+    },
+    {
+      "embed": 7.48,
+      "query_vectors": 66.51,
+      "hydrate": 76.81,
+      "retrieval_total": 150.8,
+      "llm_generate": 0.0,
+      "total": 150.8,
+      "wall_ms": 197.5975829991512
+    },
+    {
+      "embed": 7.54,
+      "query_vectors": 89.94,
+      "hydrate": 72.17,
+      "retrieval_total": 169.65,
+      "llm_generate": 0.0,
+      "total": 169.65,
+      "wall_ms": 217.15316698828246
+    },
+    {
+      "embed": 6.9,
+      "query_vectors": 171.81,
+      "hydrate": 94.43,
+      "retrieval_total": 273.13,
+      "llm_generate": 0.0,
+      "total": 273.13,
+      "wall_ms": 319.9524579977151
+    },
+    {
+      "embed": 6.97,
+      "query_vectors": 150.08,
+      "hydrate": 117.41,
+      "retrieval_total": 274.45,
+      "llm_generate": 0.0,
+      "total": 274.45,
+      "wall_ms": 323.2663329981733
+    },
+    {
+      "embed": 10.88,
+      "query_vectors": 180.3,
+      "hydrate": 90.19,
+      "retrieval_total": 281.37,
+      "llm_generate": 0.0,
+      "total": 281.37,
+      "wall_ms": 330.8565000043018
+    },
+    {
+      "embed": 7.65,
+      "query_vectors": 139.8,
+      "hydrate": 79.27,
+      "retrieval_total": 226.71,
+      "llm_generate": 0.0,
+      "total": 226.71,
+      "wall_ms": 292.04445899813436
+    },
+    {
+      "embed": 6.68,
+      "query_vectors": 63.01,
+      "hydrate": 95.48,
+      "retrieval_total": 165.17,
+      "llm_generate": 0.0,
+      "total": 165.17,
+      "wall_ms": 215.66666700528003
+    },
+    {
+      "embed": 6.8,
+      "query_vectors": 67.22,
+      "hydrate": 48.81,
+      "retrieval_total": 122.82,
+      "llm_generate": 0.0,
+      "total": 122.82,
+      "wall_ms": 168.00350000266917
+    },
+    {
+      "embed": 7.8,
+      "query_vectors": 62.14,
+      "hydrate": 100.65,
+      "retrieval_total": 170.58,
+      "llm_generate": 0.0,
+      "total": 170.58,
+      "wall_ms": 220.45516599609982
+    },
+    {
+      "embed": 7.53,
+      "query_vectors": 89.35,
+      "hydrate": 55.99,
+      "retrieval_total": 152.88,
+      "llm_generate": 0.0,
+      "total": 152.88,
+      "wall_ms": 208.21283300756477
+    },
+    {
+      "embed": 6.8,
+      "query_vectors": 74.34,
+      "hydrate": 156.19,
+      "retrieval_total": 237.33,
+      "llm_generate": 0.0,
+      "total": 237.33,
+      "wall_ms": 314.1501670033904
+    },
+    {
+      "embed": 7.66,
+      "query_vectors": 67.83,
+      "hydrate": 106.35,
+      "retrieval_total": 181.83,
+      "llm_generate": 0.0,
+      "total": 181.83,
+      "wall_ms": 225.32562499691267
+    },
+    {
+      "embed": 7.46,
+      "query_vectors": 63.45,
+      "hydrate": 101.15,
+      "retrieval_total": 172.07,
+      "llm_generate": 0.0,
+      "total": 172.07,
+      "wall_ms": 227.25145900039934
+    },
+    {
+      "embed": 7.91,
+      "query_vectors": 65.1,
+      "hydrate": 118.21,
+      "retrieval_total": 191.22,
+      "llm_generate": 0.0,
+      "total": 191.22,
+      "wall_ms": 243.1442909874022
+    },
+    {
+      "embed": 7.64,
+      "query_vectors": 64.85,
+      "hydrate": 91.33,
+      "retrieval_total": 163.82,
+      "llm_generate": 0.0,
+      "total": 163.82,
+      "wall_ms": 213.3759580028709
+    },
+    {
+      "embed": 9.7,
+      "query_vectors": 66.74,
+      "hydrate": 126.94,
+      "retrieval_total": 203.37,
+      "llm_generate": 0.0,
+      "total": 203.37,
+      "wall_ms": 253.0981250019977
+    },
+    {
+      "embed": 7.49,
+      "query_vectors": 84.46,
+      "hydrate": 76.43,
+      "retrieval_total": 168.38,
+      "llm_generate": 0.0,
+      "total": 168.38,
+      "wall_ms": 217.01537500484847
+    },
+    {
+      "embed": 6.82,
+      "query_vectors": 155.04,
+      "hydrate": 96.98,
+      "retrieval_total": 258.84,
+      "llm_generate": 0.0,
+      "total": 258.84,
+      "wall_ms": 306.4535420126049
+    },
+    {
+      "embed": 6.86,
+      "query_vectors": 85.35,
+      "hydrate": 85.9,
+      "retrieval_total": 178.11,
+      "llm_generate": 0.0,
+      "total": 178.11,
+      "wall_ms": 225.1018329989165
+    },
+    {
+      "embed": 7.07,
+      "query_vectors": 65.95,
+      "hydrate": 99.42,
+      "retrieval_total": 172.44,
+      "llm_generate": 0.0,
+      "total": 172.44,
+      "wall_ms": 223.98145899933297
+    },
+    {
+      "embed": 6.7,
+      "query_vectors": 63.4,
+      "hydrate": 92.36,
+      "retrieval_total": 162.45,
+      "llm_generate": 0.0,
+      "total": 162.45,
+      "wall_ms": 209.21045800787397
+    },
+    {
+      "embed": 6.81,
+      "query_vectors": 68.19,
+      "hydrate": 105.0,
+      "retrieval_total": 180.01,
+      "llm_generate": 0.0,
+      "total": 180.01,
+      "wall_ms": 221.3349170051515
+    },
+    {
+      "embed": 7.55,
+      "query_vectors": 66.64,
+      "hydrate": 45.27,
+      "retrieval_total": 119.45,
+      "llm_generate": 0.0,
+      "total": 119.45,
+      "wall_ms": 162.58083400316536
+    },
+    {
+      "embed": 7.52,
+      "query_vectors": 61.8,
+      "hydrate": 190.83,
+      "retrieval_total": 260.15,
+      "llm_generate": 0.0,
+      "total": 260.15,
+      "wall_ms": 305.20441599946935
+    },
+    {
+      "embed": 8.57,
+      "query_vectors": 64.26,
+      "hydrate": 130.13,
+      "retrieval_total": 202.95,
+      "llm_generate": 0.0,
+      "total": 202.95,
+      "wall_ms": 247.78533399512526
+    },
+    {
+      "embed": 8.32,
+      "query_vectors": 129.27,
+      "hydrate": 106.96,
+      "retrieval_total": 244.54,
+      "llm_generate": 0.0,
+      "total": 244.54,
+      "wall_ms": 291.94495899719186
+    },
+    {
+      "embed": 7.18,
+      "query_vectors": 66.94,
+      "hydrate": 100.54,
+      "retrieval_total": 174.67,
+      "llm_generate": 0.0,
+      "total": 174.67,
+      "wall_ms": 217.32629199686926
+    },
+    {
+      "embed": 7.71,
+      "query_vectors": 63.6,
+      "hydrate": 128.19,
+      "retrieval_total": 199.49,
+      "llm_generate": 0.0,
+      "total": 199.49,
+      "wall_ms": 246.91066599916667
+    },
+    {
+      "embed": 7.81,
+      "query_vectors": 60.56,
+      "hydrate": 142.53,
+      "retrieval_total": 210.89,
+      "llm_generate": 0.0,
+      "total": 210.89,
+      "wall_ms": 250.97579199064057
+    },
+    {
+      "embed": 6.7,
+      "query_vectors": 139.86,
+      "hydrate": 102.22,
+      "retrieval_total": 248.78,
+      "llm_generate": 0.0,
+      "total": 248.78,
+      "wall_ms": 319.94300000951625
+    },
+    {
+      "embed": 7.64,
+      "query_vectors": 64.95,
+      "hydrate": 103.1,
+      "retrieval_total": 175.69,
+      "llm_generate": 0.0,
+      "total": 175.69,
+      "wall_ms": 227.74699999717996
+    },
+    {
+      "embed": 7.43,
+      "query_vectors": 152.57,
+      "hydrate": 213.21,
+      "retrieval_total": 373.21,
+      "llm_generate": 0.0,
+      "total": 373.21,
+      "wall_ms": 428.0430829967372
+    },
+    {
+      "embed": 6.78,
+      "query_vectors": 115.04,
+      "hydrate": 78.9,
+      "retrieval_total": 200.72,
+      "llm_generate": 0.0,
+      "total": 200.72,
+      "wall_ms": 239.92474999977276
+    },
+    {
+      "embed": 7.71,
+      "query_vectors": 136.19,
+      "hydrate": 163.44,
+      "retrieval_total": 307.34,
+      "llm_generate": 0.0,
+      "total": 307.34,
+      "wall_ms": 357.8427080065012
+    },
+    {
+      "embed": 6.74,
+      "query_vectors": 86.0,
+      "hydrate": 118.77,
+      "retrieval_total": 211.51,
+      "llm_generate": 0.0,
+      "total": 211.51,
+      "wall_ms": 282.88945800159127
+    },
+    {
+      "embed": 6.66,
+      "query_vectors": 57.63,
+      "hydrate": 136.23,
+      "retrieval_total": 200.52,
+      "llm_generate": 0.0,
+      "total": 200.52,
+      "wall_ms": 243.64983300620224
+    },
+    {
+      "embed": 7.55,
+      "query_vectors": 159.03,
+      "hydrate": 91.42,
+      "retrieval_total": 258.0,
+      "llm_generate": 0.0,
+      "total": 258.0,
+      "wall_ms": 309.3113340000855
+    },
+    {
+      "embed": 8.87,
+      "query_vectors": 79.77,
+      "hydrate": 131.9,
+      "retrieval_total": 220.53,
+      "llm_generate": 0.0,
+      "total": 220.53,
+      "wall_ms": 269.7578330116812
+    },
+    {
+      "embed": 6.8,
+      "query_vectors": 82.46,
+      "hydrate": 134.63,
+      "retrieval_total": 223.88,
+      "llm_generate": 0.0,
+      "total": 223.88,
+      "wall_ms": 271.70649998879526
+    },
+    {
+      "embed": 7.89,
+      "query_vectors": 66.53,
+      "hydrate": 101.11,
+      "retrieval_total": 175.52,
+      "llm_generate": 0.0,
+      "total": 175.52,
+      "wall_ms": 220.57012499135453
+    },
+    {
+      "embed": 7.54,
+      "query_vectors": 63.3,
+      "hydrate": 113.51,
+      "retrieval_total": 184.35,
+      "llm_generate": 0.0,
+      "total": 184.35,
+      "wall_ms": 234.1550409910269
+    },
+    {
+      "embed": 10.09,
+      "query_vectors": 141.0,
+      "hydrate": 103.77,
+      "retrieval_total": 254.86,
+      "llm_generate": 0.0,
+      "total": 254.86,
+      "wall_ms": 297.2706250002375
+    },
+    {
+      "embed": 6.9,
+      "query_vectors": 84.49,
+      "hydrate": 83.87,
+      "retrieval_total": 175.26,
+      "llm_generate": 0.0,
+      "total": 175.26,
+      "wall_ms": 216.51787500013597
+    },
+    {
+      "embed": 8.39,
+      "query_vectors": 65.83,
+      "hydrate": 121.12,
+      "retrieval_total": 195.34,
+      "llm_generate": 0.0,
+      "total": 195.34,
+      "wall_ms": 240.07754199556075
+    },
+    {
+      "embed": 6.64,
+      "query_vectors": 129.16,
+      "hydrate": 62.8,
+      "retrieval_total": 198.6,
+      "llm_generate": 0.0,
+      "total": 198.6,
+      "wall_ms": 238.35949999920558
+    },
+    {
+      "embed": 6.75,
+      "query_vectors": 68.17,
+      "hydrate": 102.73,
+      "retrieval_total": 177.66,
+      "llm_generate": 0.0,
+      "total": 177.66,
+      "wall_ms": 226.12374999152962
+    },
+    {
+      "embed": 7.59,
+      "query_vectors": 60.02,
+      "hydrate": 85.11,
+      "retrieval_total": 152.72,
+      "llm_generate": 0.0,
+      "total": 152.72,
+      "wall_ms": 195.7790830056183
+    },
+    {
+      "embed": 10.39,
+      "query_vectors": 70.51,
+      "hydrate": 96.66,
+      "retrieval_total": 177.56,
+      "llm_generate": 0.0,
+      "total": 177.56,
+      "wall_ms": 221.39212499314453
+    },
+    {
+      "embed": 7.53,
+      "query_vectors": 80.65,
+      "hydrate": 80.79,
+      "retrieval_total": 168.98,
+      "llm_generate": 0.0,
+      "total": 168.98,
+      "wall_ms": 218.93020899733528
+    },
+    {
+      "embed": 7.44,
+      "query_vectors": 83.36,
+      "hydrate": 97.84,
+      "retrieval_total": 188.64,
+      "llm_generate": 0.0,
+      "total": 188.64,
+      "wall_ms": 235.34958300297149
+    },
+    {
+      "embed": 8.45,
+      "query_vectors": 64.89,
+      "hydrate": 95.89,
+      "retrieval_total": 169.23,
+      "llm_generate": 0.0,
+      "total": 169.23,
+      "wall_ms": 217.20374999858905
+    },
+    {
+      "embed": 9.47,
+      "query_vectors": 60.59,
+      "hydrate": 83.35,
+      "retrieval_total": 153.41,
+      "llm_generate": 0.0,
+      "total": 153.41,
+      "wall_ms": 201.9096250005532
+    },
+    {
+      "embed": 6.87,
+      "query_vectors": 190.53,
+      "hydrate": 117.91,
+      "retrieval_total": 315.31,
+      "llm_generate": 0.0,
+      "total": 315.31,
+      "wall_ms": 360.7012080028653
+    },
+    {
+      "embed": 10.57,
+      "query_vectors": 139.15,
+      "hydrate": 122.43,
+      "retrieval_total": 272.15,
+      "llm_generate": 0.0,
+      "total": 272.15,
+      "wall_ms": 317.2792080004001
+    },
+    {
+      "embed": 7.65,
+      "query_vectors": 63.17,
+      "hydrate": 100.41,
+      "retrieval_total": 171.23,
+      "llm_generate": 0.0,
+      "total": 171.23,
+      "wall_ms": 214.35449999989942
+    },
+    {
+      "embed": 7.52,
+      "query_vectors": 66.62,
+      "hydrate": 107.64,
+      "retrieval_total": 181.78,
+      "llm_generate": 0.0,
+      "total": 181.78,
+      "wall_ms": 228.06395900261123
+    },
+    {
+      "embed": 7.58,
+      "query_vectors": 57.72,
+      "hydrate": 120.38,
+      "retrieval_total": 185.68,
+      "llm_generate": 0.0,
+      "total": 185.68,
+      "wall_ms": 230.8421659981832
+    },
+    {
+      "embed": 8.34,
+      "query_vectors": 239.5,
+      "hydrate": 102.1,
+      "retrieval_total": 349.95,
+      "llm_generate": 0.0,
+      "total": 349.95,
+      "wall_ms": 426.63954199815635
+    },
+    {
+      "embed": 7.57,
+      "query_vectors": 62.45,
+      "hydrate": 128.14,
+      "retrieval_total": 198.16,
+      "llm_generate": 0.0,
+      "total": 198.16,
+      "wall_ms": 241.83233300573193
+    },
+    {
+      "embed": 7.43,
+      "query_vectors": 57.49,
+      "hydrate": 102.03,
+      "retrieval_total": 166.95,
+      "llm_generate": 0.0,
+      "total": 166.95,
+      "wall_ms": 214.166292003938
+    },
+    {
+      "embed": 6.64,
+      "query_vectors": 58.6,
+      "hydrate": 99.51,
+      "retrieval_total": 164.75,
+      "llm_generate": 0.0,
+      "total": 164.75,
+      "wall_ms": 212.6277920033317
+    },
+    {
+      "embed": 7.52,
+      "query_vectors": 165.83,
+      "hydrate": 91.08,
+      "retrieval_total": 264.43,
+      "llm_generate": 0.0,
+      "total": 264.43,
+      "wall_ms": 355.5157500086352
+    },
+    {
+      "embed": 6.68,
+      "query_vectors": 159.88,
+      "hydrate": 98.0,
+      "retrieval_total": 264.56,
+      "llm_generate": 0.0,
+      "total": 264.56,
+      "wall_ms": 306.40345900610555
+    },
+    {
+      "embed": 6.74,
+      "query_vectors": 79.49,
+      "hydrate": 106.11,
+      "retrieval_total": 192.34,
+      "llm_generate": 0.0,
+      "total": 192.34,
+      "wall_ms": 239.53587500727735
+    },
+    {
+      "embed": 9.47,
+      "query_vectors": 61.77,
+      "hydrate": 116.18,
+      "retrieval_total": 187.42,
+      "llm_generate": 0.0,
+      "total": 187.42,
+      "wall_ms": 235.86958399391733
+    },
+    {
+      "embed": 7.61,
+      "query_vectors": 61.1,
+      "hydrate": 121.59,
+      "retrieval_total": 190.31,
+      "llm_generate": 0.0,
+      "total": 190.31,
+      "wall_ms": 344.3039589910768
+    },
+    {
+      "embed": 6.68,
+      "query_vectors": 66.06,
+      "hydrate": 69.61,
+      "retrieval_total": 142.35,
+      "llm_generate": 0.0,
+      "total": 142.35,
+      "wall_ms": 193.33866599481553
+    },
+    {
+      "embed": 7.49,
+      "query_vectors": 104.75,
+      "hydrate": 87.69,
+      "retrieval_total": 199.93,
+      "llm_generate": 0.0,
+      "total": 199.93,
+      "wall_ms": 248.42312499822583
+    },
+    {
+      "embed": 6.81,
+      "query_vectors": 63.27,
+      "hydrate": 137.33,
+      "retrieval_total": 207.42,
+      "llm_generate": 0.0,
+      "total": 207.42,
+      "wall_ms": 251.11791600647848
+    },
+    {
+      "embed": 7.86,
+      "query_vectors": 80.99,
+      "hydrate": 175.95,
+      "retrieval_total": 264.79,
+      "llm_generate": 0.0,
+      "total": 264.79,
+      "wall_ms": 309.7780420066556
+    },
+    {
+      "embed": 7.58,
+      "query_vectors": 68.86,
+      "hydrate": 117.4,
+      "retrieval_total": 193.84,
+      "llm_generate": 0.0,
+      "total": 193.84,
+      "wall_ms": 241.31699999270495
+    },
+    {
+      "embed": 7.52,
+      "query_vectors": 63.93,
+      "hydrate": 138.47,
+      "retrieval_total": 209.91,
+      "llm_generate": 0.0,
+      "total": 209.91,
+      "wall_ms": 256.61933299852535
+    },
+    {
+      "embed": 6.71,
+      "query_vectors": 61.46,
+      "hydrate": 166.35,
+      "retrieval_total": 234.51,
+      "llm_generate": 0.0,
+      "total": 234.51,
+      "wall_ms": 278.2950419932604
+    },
+    {
+      "embed": 8.87,
+      "query_vectors": 63.52,
+      "hydrate": 115.98,
+      "retrieval_total": 188.37,
+      "llm_generate": 0.0,
+      "total": 188.37,
+      "wall_ms": 234.04783399018925
+    },
+    {
+      "embed": 7.79,
+      "query_vectors": 64.77,
+      "hydrate": 73.26,
+      "retrieval_total": 145.81,
+      "llm_generate": 0.0,
+      "total": 145.81,
+      "wall_ms": 193.8695419958094
+    },
+    {
+      "embed": 8.75,
+      "query_vectors": 67.19,
+      "hydrate": 99.39,
+      "retrieval_total": 175.33,
+      "llm_generate": 0.0,
+      "total": 175.33,
+      "wall_ms": 218.07729100692086
+    },
+    {
+      "embed": 7.98,
+      "query_vectors": 181.12,
+      "hydrate": 64.28,
+      "retrieval_total": 253.38,
+      "llm_generate": 0.0,
+      "total": 253.38,
+      "wall_ms": 308.65862499922514
+    },
+    {
+      "embed": 6.75,
+      "query_vectors": 64.69,
+      "hydrate": 83.29,
+      "retrieval_total": 154.73,
+      "llm_generate": 0.0,
+      "total": 154.73,
+      "wall_ms": 197.09883400355466
+    },
+    {
+      "embed": 7.98,
+      "query_vectors": 179.56,
+      "hydrate": 84.73,
+      "retrieval_total": 272.27,
+      "llm_generate": 0.0,
+      "total": 272.27,
+      "wall_ms": 319.4176249962766
+    },
+    {
+      "embed": 6.8,
+      "query_vectors": 62.69,
+      "hydrate": 68.56,
+      "retrieval_total": 138.06,
+      "llm_generate": 0.0,
+      "total": 138.06,
+      "wall_ms": 184.4387079909211
+    },
+    {
+      "embed": 7.57,
+      "query_vectors": 61.89,
+      "hydrate": 51.7,
+      "retrieval_total": 121.16,
+      "llm_generate": 0.0,
+      "total": 121.16,
+      "wall_ms": 164.81445799581707
+    },
+    {
+      "embed": 6.73,
+      "query_vectors": 61.72,
+      "hydrate": 80.91,
+      "retrieval_total": 149.36,
+      "llm_generate": 0.0,
+      "total": 149.36,
+      "wall_ms": 192.67554199905135
+    },
+    {
+      "embed": 10.02,
+      "query_vectors": 62.42,
+      "hydrate": 82.1,
+      "retrieval_total": 154.54,
+      "llm_generate": 0.0,
+      "total": 154.54,
+      "wall_ms": 200.2318749873666
+    },
+    {
+      "embed": 8.51,
+      "query_vectors": 74.24,
+      "hydrate": 96.69,
+      "retrieval_total": 179.44,
+      "llm_generate": 0.0,
+      "total": 179.44,
+      "wall_ms": 224.7264999896288
+    },
+    {
+      "embed": 8.36,
+      "query_vectors": 67.4,
+      "hydrate": 108.59,
+      "retrieval_total": 184.35,
+      "llm_generate": 0.0,
+      "total": 184.35,
+      "wall_ms": 228.59666599833872
+    },
+    {
+      "embed": 10.85,
+      "query_vectors": 68.69,
+      "hydrate": 97.75,
+      "retrieval_total": 177.29,
+      "llm_generate": 0.0,
+      "total": 177.29,
+      "wall_ms": 222.61091700056568
+    },
+    {
+      "embed": 9.64,
+      "query_vectors": 67.24,
+      "hydrate": 166.07,
+      "retrieval_total": 242.95,
+      "llm_generate": 0.0,
+      "total": 242.95,
+      "wall_ms": 288.46666699973866
+    },
+    {
+      "embed": 6.77,
+      "query_vectors": 58.13,
+      "hydrate": 66.56,
+      "retrieval_total": 131.46,
+      "llm_generate": 0.0,
+      "total": 131.46,
+      "wall_ms": 174.13329100236297
+    },
+    {
+      "embed": 6.73,
+      "query_vectors": 175.36,
+      "hydrate": 119.76,
+      "retrieval_total": 301.86,
+      "llm_generate": 0.0,
+      "total": 301.86,
+      "wall_ms": 348.3845409937203
+    },
+    {
+      "embed": 7.64,
+      "query_vectors": 64.96,
+      "hydrate": 90.96,
+      "retrieval_total": 163.55,
+      "llm_generate": 0.0,
+      "total": 163.55,
+      "wall_ms": 213.57554200221784
+    }
+  ],
+  "full_path_raw": [
+    {
+      "embed": 6.91,
+      "query_vectors": 142.04,
+      "hydrate": 171.64,
+      "retrieval_total": 320.59,
+      "llm_generate": 4191.41,
+      "total": 4512.0,
+      "wall_ms": 4558.6949169955915
+    },
+    {
+      "embed": 7.62,
+      "query_vectors": 60.88,
+      "hydrate": 139.52,
+      "retrieval_total": 208.02,
+      "llm_generate": 1804.59,
+      "total": 2012.61,
+      "wall_ms": 2058.7852079916047
+    },
+    {
+      "embed": 7.57,
+      "query_vectors": 85.65,
+      "hydrate": 138.36,
+      "retrieval_total": 231.58,
+      "llm_generate": 2566.7,
+      "total": 2798.28,
+      "wall_ms": 2844.7300830011955
+    },
+    {
+      "embed": 8.02,
+      "query_vectors": 68.18,
+      "hydrate": 67.02,
+      "retrieval_total": 143.22,
+      "llm_generate": 2724.04,
+      "total": 2867.26,
+      "wall_ms": 2912.0094160025474
+    },
+    {
+      "embed": 9.16,
+      "query_vectors": 63.92,
+      "hydrate": 59.12,
+      "retrieval_total": 132.21,
+      "llm_generate": 4373.95,
+      "total": 4506.16,
+      "wall_ms": 4553.473292005947
+    },
+    {
+      "embed": 6.76,
+      "query_vectors": 61.64,
+      "hydrate": 129.43,
+      "retrieval_total": 197.82,
+      "llm_generate": 17126.94,
+      "total": 17324.76,
+      "wall_ms": 17383.710791997146
+    },
+    {
+      "embed": 6.68,
+      "query_vectors": 77.87,
+      "hydrate": 180.2,
+      "retrieval_total": 264.74,
+      "llm_generate": 7619.16,
+      "total": 7883.9,
+      "wall_ms": 7931.544833001681
+    },
+    {
+      "embed": 8.7,
+      "query_vectors": 64.01,
+      "hydrate": 179.0,
+      "retrieval_total": 251.71,
+      "llm_generate": 7564.69,
+      "total": 7816.4,
+      "wall_ms": 7864.88000000827
+    },
+    {
+      "embed": 6.75,
+      "query_vectors": 63.0,
+      "hydrate": 189.7,
+      "retrieval_total": 259.45,
+      "llm_generate": 3445.2,
+      "total": 3704.65,
+      "wall_ms": 3752.1908750059083
+    },
+    {
+      "embed": 8.87,
+      "query_vectors": 66.94,
+      "hydrate": 94.28,
+      "retrieval_total": 170.08,
+      "llm_generate": 4673.77,
+      "total": 4843.85,
+      "wall_ms": 4976.852624997264
+    },
+    {
+      "embed": 8.87,
+      "query_vectors": 68.24,
+      "hydrate": 53.23,
+      "retrieval_total": 130.34,
+      "llm_generate": 3217.64,
+      "total": 3347.98,
+      "wall_ms": 3398.1480410002405
+    },
+    {
+      "embed": 8.82,
+      "query_vectors": 65.45,
+      "hydrate": 94.26,
+      "retrieval_total": 168.53,
+      "llm_generate": 4172.65,
+      "total": 4341.18,
+      "wall_ms": 4384.8458340071375
+    },
+    {
+      "embed": 7.42,
+      "query_vectors": 86.45,
+      "hydrate": 114.22,
+      "retrieval_total": 208.09,
+      "llm_generate": 2992.89,
+      "total": 3200.98,
+      "wall_ms": 3275.899957996444
+    },
+    {
+      "embed": 6.98,
+      "query_vectors": 88.18,
+      "hydrate": 89.61,
+      "retrieval_total": 184.77,
+      "llm_generate": 8816.35,
+      "total": 9001.12,
+      "wall_ms": 9048.540082992986
+    },
+    {
+      "embed": 13.66,
+      "query_vectors": 59.75,
+      "hydrate": 210.15,
+      "retrieval_total": 283.56,
+      "llm_generate": 2380.08,
+      "total": 2663.64,
+      "wall_ms": 2707.0272079872666
+    }
+  ],
+  "gate_pass": true
+}

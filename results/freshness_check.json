@@ -1,0 +1,115 @@
+{
+  "n": 20,
+  "n_timed_out": 0,
+  "poll_interval_ms": 50,
+  "lag_ms": {
+    "n": 20,
+    "min": 364.4402089994401,
+    "p50": 452.8069165025954,
+    "p95": 597.0064000081038,
+    "p99": 633.154280008166,
+    "max": 642.1912500081817
+  },
+  "samples": [
+    {
+      "key": "canary-freshness-check-0",
+      "lag_ms": 490.31212499539834,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-1",
+      "lag_ms": 464.6427920088172,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-2",
+      "lag_ms": 386.08362500963267,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-3",
+      "lag_ms": 434.6807919937419,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-4",
+      "lag_ms": 429.6754169918131,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-5",
+      "lag_ms": 642.1912500081817,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-6",
+      "lag_ms": 431.6587079956662,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-7",
+      "lag_ms": 377.59504100540653,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-8",
+      "lag_ms": 499.3669170071371,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-9",
+      "lag_ms": 368.1272079993505,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-10",
+      "lag_ms": 568.536499995389,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-11",
+      "lag_ms": 594.6282500080997,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-12",
+      "lag_ms": 464.6050000010291,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-13",
+      "lag_ms": 434.17779200535733,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-14",
+      "lag_ms": 502.0761250052601,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-15",
+      "lag_ms": 470.23762499156874,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-16",
+      "lag_ms": 364.4402089994401,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-17",
+      "lag_ms": 427.553125002305,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-18",
+      "lag_ms": 553.5880410025129,
+      "polls": 1
+    },
+    {
+      "key": "canary-freshness-check-19",
+      "lag_ms": 441.0088330041617,
+      "polls": 1
+    }
+  ]
+}

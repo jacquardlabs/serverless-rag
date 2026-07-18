@@ -1,0 +1,56 @@
+{
+  "core_production_footprint": {
+    "s3_vectors_index": {
+      "bytes": 4411872159.919999,
+      "gb": 4.411872159919999,
+      "monthly_cost": 0.2647123295951999
+    },
+    "s3_annotations": {
+      "bytes": 1462459973.76,
+      "gb": 1.46245997376,
+      "monthly_cost": 0.038755189304639996
+    },
+    "s3_page_objects": {
+      "bytes": 1273822402,
+      "gb": 1.273822402,
+      "monthly_cost": 0.033756293653
+    },
+    "s3_metadata_annotation_table": {
+      "bytes": 401951400,
+      "gb": 0.4019514,
+      "monthly_cost": 0.0106517121,
+      "is_estimate": true
+    }
+  },
+  "core_production_footprint_total_monthly": 0.3478755246528399,
+  "build_artifacts_not_required_for_serving": {
+    "parquet_shards_ground_truth": {
+      "bytes": 6065865835,
+      "gb": 6.065865835,
+      "monthly_cost": 0.1607454446275
+    },
+    "m2_manifest": {
+      "bytes": 1486866931,
+      "gb": 1.486866931,
+      "monthly_cost": 0.0394019736715
+    },
+    "telemetry": {
+      "bytes": 40129344,
+      "gb": 0.040129344,
+      "monthly_cost": 0.001063427616
+    }
+  },
+  "build_artifacts_total_monthly": 0.20121084591500002,
+  "grand_total_monthly_incl_build_artifacts": 0.5490863705678399,
+  "gate_metric": "core_production_footprint_total_monthly",
+  "gate_threshold_usd": 5.0,
+  "gate_pass": true,
+  "gate_pass_incl_build_artifacts": true,
+  "opensearch_serverless_comparison": {
+    "classic_collection_min_monthly": 350.4,
+    "classic_collection_basis": "2 OCU minimum (1 indexing HA + 1 search HA) x $0.24/OCU-hr x 730hr/mo, always-on regardless of traffic",
+    "nextgen_collection_estimated_monthly": 0.14296309071359997,
+    "nextgen_collection_basis": "compute scales to zero after 10min idle (no minimum OCU) but managed storage still bills at $0.02/GB-mo for ~7.15GB equivalent indexed data",
+    "note": "NextGen is a materially better idle story than the classic always-on OCU floor this project's design doc anticipated \u2014 verified live against aws.amazon.com/opensearch-service/pricing/, not assumed from training data."
+  }
+}

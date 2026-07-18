@@ -1,0 +1,174 @@
+[
+  {
+    "question": "what is non controlling interest on balance sheet",
+    "answer": "Based on the available sources, **non-controlling interest (also called minority interest)** on the balance sheet is reported as follows:\n\n- **Under IFRS**: The non-controlling interest is reported in accordance with IFRS 5 and is shown at the **very bottom of the Equity section** on the consolidated balance sheet, and subsequently on the statement of changes in equity [2].\n\n- **Under US GAAP**: Minority interest can historically be reported in one of three places \u2014 the **liabilities section**, the **equity section**, or the **mezzanine section** (located between liabilities and equity). However, following **FASB FAS 160 and FAS 141r**, it is **no longer acceptable** to report minority interest in the mezzanine section of the balance sheet [2].\n\nIn summary, non-controlling interest represents the ownership stake in a subsidiary not held by the parent company, and its placement on the balance sheet depends on the accounting standards being followed [2].",
+    "retrieved_chunks": [
+      {
+        "title": "Cash flow statement",
+        "passage_id": "doc37284",
+        "source_key": "pages/cash-flow-statement.txt",
+        "annotation_name": "chunk-0020",
+        "distance": 0.23075807094573975
+      },
+      {
+        "title": "Minority interest",
+        "passage_id": "doc5",
+        "source_key": "pages/minority-interest.txt",
+        "annotation_name": "chunk-0006",
+        "distance": 0.23205482959747314
+      },
+      {
+        "title": "Balance sheet",
+        "passage_id": "doc1457694",
+        "source_key": "pages/balance-sheet.txt",
+        "annotation_name": "chunk-0011",
+        "distance": 0.2454618215560913
+      },
+      {
+        "title": "Tax rates in Europe",
+        "passage_id": "doc196647",
+        "source_key": "pages/tax-rates-in-europe.txt",
+        "annotation_name": "chunk-0003",
+        "distance": 0.24745136499404907
+      },
+      {
+        "title": "Net operating assets",
+        "passage_id": "doc2343214",
+        "source_key": "pages/net-operating-assets.txt",
+        "annotation_name": "chunk-0002",
+        "distance": 0.25461310148239136
+      },
+      {
+        "title": "Debits and credits",
+        "passage_id": "doc747133",
+        "source_key": "pages/debits-and-credits.txt",
+        "annotation_name": "chunk-0023",
+        "distance": 0.25559985637664795
+      },
+      {
+        "title": "Historical cost",
+        "passage_id": "doc927408",
+        "source_key": "pages/historical-cost.txt",
+        "annotation_name": "chunk-0025",
+        "distance": 0.26070088148117065
+      },
+      {
+        "title": "Business valuation",
+        "passage_id": "doc2596739",
+        "source_key": "pages/business-valuation.txt",
+        "annotation_name": "chunk-0064",
+        "distance": 0.2610011696815491
+      },
+      {
+        "title": "Feudalism in England",
+        "passage_id": "doc1358547",
+        "source_key": "pages/feudalism-in-england.txt",
+        "annotation_name": "chunk-0013",
+        "distance": 0.2614452838897705
+      },
+      {
+        "title": "Nominal interest rate",
+        "passage_id": "doc1998143",
+        "source_key": "pages/nominal-interest-rate.txt",
+        "annotation_name": "chunk-0008",
+        "distance": 0.2614816427230835
+      }
+    ],
+    "timing_ms": {
+      "embed": 6.74,
+      "query_vectors": 199.02,
+      "hydrate": 173.15,
+      "retrieval_total": 378.92,
+      "llm_generate": 4451.55,
+      "total": 4830.47
+    },
+    "wall_ms": 4961.85870798945,
+    "status": 200
+  },
+  {
+    "question": "who plays the joker in the dark knight",
+    "answer": "Based on the sources, the Joker in *The Dark Knight* (2008) was played by **Heath Ledger**, a late Australian actor [1][5]. His performance won him the **Academy Award for Best Supporting Actor** posthumously, as he passed away on January 22, 2008, before the film's release [10].",
+    "retrieved_chunks": [
+      {
+        "title": "Joker (The Dark Knight)",
+        "passage_id": "doc133304",
+        "source_key": "pages/joker-the-dark-knight.txt",
+        "annotation_name": "chunk-0001",
+        "distance": 0.23434221744537354
+      },
+      {
+        "title": "The Joker (The Dark Knight)",
+        "passage_id": "doc304585",
+        "source_key": "pages/the-joker-the-dark-knight.txt",
+        "annotation_name": "chunk-0004",
+        "distance": 0.2347913384437561
+      },
+      {
+        "title": "Joker in other media",
+        "passage_id": "doc2371637",
+        "source_key": "pages/joker-in-other-media.txt",
+        "annotation_name": "chunk-0002",
+        "distance": 0.23597967624664307
+      },
+      {
+        "title": "Joker in other media",
+        "passage_id": "doc2371667",
+        "source_key": "pages/joker-in-other-media.txt",
+        "annotation_name": "chunk-0032",
+        "distance": 0.23737621307373047
+      },
+      {
+        "title": "The Joker (The Dark Knight)",
+        "passage_id": "doc304582",
+        "source_key": "pages/the-joker-the-dark-knight.txt",
+        "annotation_name": "chunk-0001",
+        "distance": 0.2500348687171936
+      },
+      {
+        "title": "The Dark Knight Rises",
+        "passage_id": "doc161492",
+        "source_key": "pages/the-dark-knight-rises.txt",
+        "annotation_name": "chunk-0012",
+        "distance": 0.25135695934295654
+      },
+      {
+        "title": "The Joker (The Dark Knight)",
+        "passage_id": "doc304609",
+        "source_key": "pages/the-joker-the-dark-knight.txt",
+        "annotation_name": "chunk-0028",
+        "distance": 0.2535378336906433
+      },
+      {
+        "title": "List of Black Butler characters",
+        "passage_id": "doc1876703",
+        "source_key": "pages/list-of-black-butler-characters.txt",
+        "annotation_name": "chunk-0037",
+        "distance": 0.25700843334198
+      },
+      {
+        "title": "James Gordon (comics)",
+        "passage_id": "doc1050255",
+        "source_key": "pages/james-gordon-comics.txt",
+        "annotation_name": "chunk-0076",
+        "distance": 0.25907307863235474
+      },
+      {
+        "title": "Heath Ledger",
+        "passage_id": "doc46892",
+        "source_key": "pages/heath-ledger.txt",
+        "annotation_name": "chunk-0009",
+        "distance": 0.25972700119018555
+      }
+    ],
+    "timing_ms": {
+      "embed": 6.75,
+      "query_vectors": 183.43,
+      "hydrate": 156.69,
+      "retrieval_total": 346.87,
+      "llm_generate": 2689.5,
+      "total": 3036.37
+    },
+    "wall_ms": 3217.5726660061628,
+    "status": 200
+  }
+]
